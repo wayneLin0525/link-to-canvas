@@ -2,17 +2,21 @@
 
 **把长视频和播客变成一张可以边读边听的脑图。** 给 Agent 一条 YouTube、B 站长视频链接，或一份播客音频文件。打开生成的离线画布，先看内容简介，再点一个话题，逐字稿和播放器就会一起跳到对应段落。英文口播附逐段中译，Markdown 全文与 XMind 脑图也可单独使用。
 
-[体验示例画布](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wayneLin0525/link-to-canvas/487456315e5723b440a6518c2c99b45ca9510e9f/docs/index.html) · [快速开始](#快速开始)
+[快速开始](#快速开始)
 
-## 看一遍，再动手试试
+## 画布示例
 
-两份原创短样例分别演示视频回看和播客回听。点击动图可看带原声的操作实录。
+### 视频 · 一条折线，两种纵轴
 
-| 视频 · 一条折线，两种纵轴 | 播客 · 八个鼓点，两种重音 |
-| --- | --- |
-| [![视频画布实录：点选纵轴章节，查看折线图和双语逐字稿](docs/video/preview.gif)](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wayneLin0525/link-to-canvas/487456315e5723b440a6518c2c99b45ca9510e9f/docs/index.html#video) | [![播客画布实录：点选重音章节，定位逐字稿并回听鼓点](docs/podcast/preview.gif)](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wayneLin0525/link-to-canvas/487456315e5723b440a6518c2c99b45ca9510e9f/docs/index.html#podcast) |
-| 点「把纵轴从 46 画起」，回到 **00:09** 看同一组数字怎样画出更陡的线。 | 点「重音挪到偶数拍」，从 **00:13** 听讲解和第二组鼓点。 |
-| [▶ 看有声演示](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wayneLin0525/link-to-canvas/487456315e5723b440a6518c2c99b45ca9510e9f/docs/index.html#video) · [打开视频画布 →](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wayneLin0525/link-to-canvas/487456315e5723b440a6518c2c99b45ca9510e9f/docs/video/index.html) | [▶ 看有声演示](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wayneLin0525/link-to-canvas/487456315e5723b440a6518c2c99b45ca9510e9f/docs/index.html#podcast) · [打开播客画布 →](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wayneLin0525/link-to-canvas/487456315e5723b440a6518c2c99b45ca9510e9f/docs/podcast/index.html) |
+点选「把纵轴从 46 画起」，原片会跳到 **00:09**，右侧同步显示这段讲解的中英逐字稿。
+
+<a href="https://htmlpreview.github.io/?https://raw.githubusercontent.com/wayneLin0525/link-to-canvas/487456315e5723b440a6518c2c99b45ca9510e9f/docs/video/index.html"><img src="docs/video/preview.gif" alt="一条折线，两种纵轴的画布操作预览"><br>打开视频画布</a>
+
+### 播客 · 八个鼓点，两种重音
+
+点选「重音挪到偶数拍」，按下播放，就能从 **00:13** 回听讲解和第二组鼓点。
+
+<a href="https://htmlpreview.github.io/?https://raw.githubusercontent.com/wayneLin0525/link-to-canvas/487456315e5723b440a6518c2c99b45ca9510e9f/docs/podcast/index.html"><img src="docs/podcast/preview.gif" alt="八个鼓点，两种重音的画布操作预览"><br>打开播客画布</a>
 
 ## 快速开始
 
