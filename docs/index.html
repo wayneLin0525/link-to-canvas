@@ -1,18 +1,26 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>画布演示 · Link to Canvas</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#faf8f3;color:#242c2e;font:16px/1.65 system-ui,-apple-system,"PingFang SC",sans-serif}main,header,footer{max-width:1040px;margin:auto;padding:0 24px}header{padding-block:20px;border-bottom:1px solid #d6d5cd;display:flex;align-items:center;justify-content:space-between;gap:10px}header strong{font-family:Georgia,serif;font-size:21px}nav{display:flex;gap:18px}a{color:#335b57;text-underline-offset:4px}main{padding-top:32px}h1{font-size:clamp(24px,4vw,36px);margin:0 0 15px}section{display:grid;grid-template-columns:1fr 2fr;gap:28px;align-items:start;padding:40px 0;border-top:1px solid #d6d5cd;scroll-margin-top:10px}h2{margin:5px 0 12px;font-size:clamp(23px,3.4vw,34px);line-height:1.3;font-family:"Songti SC",serif}p{margin:0 0 16px}small{color:#626965}video{width:100%;height:auto;display:block;background:#26282b;border-radius:6px}.open{display:inline-block;background:#254743;color:white;text-decoration:none;padding:8px 14px;border-radius:4px;font-weight:600}.files{margin-top:13px;font-size:13px}footer{padding-block:24px;font-size:13px;color:#5d655f;border-top:1px solid #d6d5cd}a:focus-visible{outline:3px solid #8c72ac;outline-offset:4px}@media(max-width:730px){header,main,footer{padding-inline:16px}section{display:flex;flex-direction:column;gap:15px;padding-block:25px}header strong{font-size:17px}nav{gap:10px;font-size:13px}}
 </style>
-<header><strong>Link to Canvas</strong><nav aria-label="页面导航"><a href="#video">视频</a><a href="#podcast">播客</a><a href="https://github.com/wayneLin0525/link-to-canvas#readme">GitHub ↗</a></nav></header>
+</head>
+<body>
+<header><strong>Link to Canvas</strong><nav aria-label="页面导航"><a href="#video">视频</a><a href="#podcast">播客</a><a href="https://github.com/wayneLin0525/link-to-canvas">GitHub ↗</a></nav></header>
 <main>
 <h1>阅读画布演示</h1>
-<section id="video"><div><small>视频演示</small><h2>一条折线，两种纵轴</h2><p>打开画布，点「把纵轴从 46 画起」。逐字稿会定位到这一段，原片也会跳到第 9 秒。</p><a class="open" href="video/">打开视频画布 →</a><div class="files"><a href="https://github.com/wayneLin0525/link-to-canvas/blob/main/docs/video/transcript.md">双语逐字稿</a> · <a href="video/outline.xmind" download>下载 XMind</a></div></div>
-<video controls playsinline preload="metadata" poster="video/preview.jpg" aria-label="视频画布操作实录"><source src="video/walkthrough.mp4" type="video/mp4"><track kind="captions" src="video/captions.vtt" srclang="zh" label="简体中文"><a href="video/walkthrough.mp4">观看视频实录</a></video></section>
-<section id="podcast"><div><small>播客演示</small><h2>八个鼓点，两种重音</h2><p>点「重音挪到偶数拍」，再按播放。听听讲解后的八个鼓点，跟着逐字稿找出哪一拍更响。</p><a class="open" href="podcast/">打开播客画布 →</a><div class="files"><a href="https://github.com/wayneLin0525/link-to-canvas/blob/main/docs/podcast/transcript.md">双语逐字稿</a> · <a href="podcast/outline.xmind" download>下载 XMind</a></div></div>
-<video controls playsinline preload="metadata" poster="podcast/preview.jpg" aria-label="播客画布操作实录"><source src="podcast/walkthrough.mp4" type="video/mp4"><track kind="captions" src="podcast/captions.vtt" srclang="zh" label="简体中文"><a href="podcast/walkthrough.mp4">观看播客实录</a></video></section>
+<section id="video"><div><small>视频演示</small><h2>一条折线，两种纵轴</h2><p>打开画布，点「把纵轴从 46 画起」。逐字稿会定位到这一段，原片也会跳到第 9 秒。</p><a class="open" href="video/index.html">打开视频画布 →</a><div class="files"><a href="https://github.com/wayneLin0525/link-to-canvas/blob/main/docs/video/transcript.md">双语逐字稿</a> · <a href="video/outline.xmind" download>下载 XMind</a></div></div>
+<video crossorigin="anonymous" controls playsinline preload="metadata" poster="video/preview.jpg" aria-label="视频画布操作实录"><source src="video/walkthrough.mp4" type="video/mp4"><track kind="captions" src="video/captions.vtt" srclang="zh" label="简体中文"><a href="video/walkthrough.mp4">观看视频实录</a></video></section>
+<section id="podcast"><div><small>播客演示</small><h2>八个鼓点，两种重音</h2><p>点「重音挪到偶数拍」，再按播放。听听讲解后的八个鼓点，跟着逐字稿找出哪一拍更响。</p><a class="open" href="podcast/index.html">打开播客画布 →</a><div class="files"><a href="https://github.com/wayneLin0525/link-to-canvas/blob/main/docs/podcast/transcript.md">双语逐字稿</a> · <a href="podcast/outline.xmind" download>下载 XMind</a></div></div>
+<video crossorigin="anonymous" controls playsinline preload="metadata" poster="podcast/preview.jpg" aria-label="播客画布操作实录"><source src="podcast/walkthrough.mp4" type="video/mp4"><track kind="captions" src="podcast/captions.vtt" srclang="zh" label="简体中文"><a href="podcast/walkthrough.mp4">观看播客实录</a></video></section>
 </main>
 <footer>两份短样例的讲稿、图表与鼓点均为本项目原创。英文旁白使用 <a href="https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/ljspeech/high">Piper LJSpeech</a> 合成。</footer>
+<script>
+const section = document.getElementById(location.hash.slice(1));
+if (section) requestAnimationFrame(() => section.scrollIntoView());
+</script>
+</body>
 </html>
