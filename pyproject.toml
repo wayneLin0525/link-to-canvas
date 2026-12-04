@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "link-to-canvas"
+version = "0.1.0"
+description = "Turn long media and articles into source-linked reading canvases with your agent."
+requires-python = ">=3.11"
+license = "MIT"
+readme = "README.md"
+dependencies = [
+  "yt-dlp[default]>=2026.11.23", "beautifulsoup4>=4.12,<5", "trafilatura>=2,<3",
+  "feedparser>=6,<7", "requests>=2.32,<3", "filelock>=3.16,<4",
+  "imageio-ffmpeg>=0.6,<1", "faster-whisper>=1.2,<2"
+]
+
+[project.scripts]
+link-to-canvas = "link_to_canvas.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/link_to_canvas"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"skills/link-to-canvas" = "link_to_canvas/skilldata"
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/skills", "/tests", "/examples", "/README.md", "/LICENSE", "/pyproject.toml"]
