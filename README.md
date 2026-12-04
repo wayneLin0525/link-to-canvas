@@ -1,12 +1,22 @@
 # Link to Canvas
 
-Link to Canvas 是一个用 AI Agent 整理长视频和播客的开源工具。给 Agent 一条 YouTube 或 B 站的长视频链接，或一份播客音频文件，就能生成逐字稿、XMind 脑图和离线阅读画布。
+**把长视频和播客变成一张可以边读边听的脑图。** 给 Agent 一条 YouTube、B 站长视频链接，或一份播客音频文件。打开生成的离线画布，先看内容简介，再点一个话题，逐字稿和播放器就会一起跳到对应段落。英文口播附逐段中译，Markdown 全文与 XMind 脑图也可单独使用。
 
-打开画布，先读分点简介，再展开脑图。点击感兴趣的主题，就能跳到对应的逐字稿和播放位置。每期的原媒体和成品保存在同一个文件夹，英文口播逐段附简体中文翻译。
+[体验示例画布](https://waynelin0525.github.io/link-to-canvas/) · [快速开始](#快速开始)
+
+## 看一遍，再动手试试
+
+两份原创短样例分别演示视频回看和播客回听。点击动图可看带原声的操作实录。
+
+| 视频 · 一条折线，两种纵轴 | 播客 · 八个鼓点，两种重音 |
+| --- | --- |
+| [![视频画布实录：点选纵轴章节，查看折线图和双语逐字稿](docs/video/preview.gif)](https://waynelin0525.github.io/link-to-canvas/#video) | [![播客画布实录：点选重音章节，定位逐字稿并回听鼓点](docs/podcast/preview.gif)](https://waynelin0525.github.io/link-to-canvas/#podcast) |
+| 点「把纵轴从 46 画起」，回到 **00:09** 看同一组数字怎样画出更陡的线。 | 点「重音挪到偶数拍」，从 **00:13** 听讲解和第二组鼓点。 |
+| [▶ 看有声演示](https://waynelin0525.github.io/link-to-canvas/#video) · [打开视频画布 →](https://waynelin0525.github.io/link-to-canvas/video/) | [▶ 看有声演示](https://waynelin0525.github.io/link-to-canvas/#podcast) · [打开播客画布 →](https://waynelin0525.github.io/link-to-canvas/podcast/) |
 
 ## 快速开始
 
-**首次使用**，把这句话发给能运行本地命令的 Agent：
+**首次使用**，把这句话发给能运行本地命令、读写文件的 Agent：
 
 > 请安装 https://github.com/wayneLin0525/link-to-canvas 的命令行工具和配套 Skill，运行环境检查。
 
